@@ -5,7 +5,14 @@
 <!-- Home Assistant sign-in: Strøm+ is identified by this page, and Home Assistant sends you back to the app here. -->
 <link rel="redirect_uri" href="stromplus://ha-auth">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Strøm+ – support</title>
+<title>Strøm+ – elpris og forbrug</title>
+<meta name="description" content="Se hvornår strømmen er billigst, hvad dit eget forbrug koster, og start opvasken eller elbilen i den billigste time. Gratis, uden reklamer.">
+<meta name="apple-itunes-app" content="app-id=6843174461">
+<meta property="og:title" content="Strøm+ – elpris og forbrug">
+<meta property="og:description" content="De næste 24 timer som et prisur, dit eget forbrug fra Eloverblik, og elbil og maskiner i de billige timer.">
+<meta property="og:image" content="https://majidkabir.github.io/strom/og.png">
+<meta property="og:url" content="https://majidkabir.github.io/strom/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,6 +20,8 @@
   <a class="lang" href="#english">English</a>
   <h1>Strøm<span>+</span></h1>
   <p class="lead">Se hvornår strømmen er billigst, og hvad dit eget forbrug koster.</p>
+  <p class="get"><a href="https://apps.apple.com/dk/app/str%C3%B8m-power-price-and-use/id6843174461"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/da-dk?size=250x83" alt="Hent i App Store" width="150" height="50"></a>
+  <a class="apk" href="https://github.com/majidkabir/strom-plus-android/releases/latest/download/strom-plus.apk">Android (APK)</a></p>
   <nav><a href="privacy.html">Privatlivspolitik</a><a href="https://github.com/majidkabir/strom-plus">Kildekode</a><a href="https://github.com/majidkabir/strom-plus/issues">Skriv til os</a></nav>
 </header>
 
@@ -21,8 +30,8 @@
 <ol>
   <li>Åbn appen og vælg dit prisområde (DK1 vest for Storebælt, DK2 øst). Priserne virker med det samme.</li>
   <li>Vil du se dit eget forbrug, så gå til <a href="https://eloverblik.dk">eloverblik.dk</a>, vælg <b>Privat</b> og log ind med MitID.</li>
-  <li>Vælg <b>Datadeling</b> i menuen, tryk <b>Opret token</b>, giv den et navn (fx Strøm+) og kopiér den. Den gælder et år.</li>
-  <li>Indsæt nøglen i Strøm+ under <b>Indstillinger</b>, og vælg din måler.</li>
+  <li>Åbn menuen (☰), og vælg <b>API-adgang</b>. Tryk på <b>Opret token</b>, kald det Strøm+, sæt flueben og bekræft. Det gælder et år.</li>
+  <li>Tryk på <b>Kopier til udklipsholder</b>, og gå tilbage til Strøm+. Den finder selv token og forbinder. Vælg derefter din måler.</li>
 </ol>
 <p>Vil du bare se, hvad appen kan, så vælg <b>Udforsk med eksempeldata</b> under Indstillinger.</p>
 </div>
@@ -36,13 +45,15 @@
 <hr>
 <h1 id="english">Strøm<span>+</span> support</h1>
 <p class="lead">See when electricity is cheapest in Denmark and what your own use costs.</p>
+<p class="get"><a href="https://apps.apple.com/dk/app/str%C3%B8m-power-price-and-use/id6843174461"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-gb?size=250x83" alt="Download on the App Store" width="150" height="50"></a>
+<a class="apk" href="https://github.com/majidkabir/strom-plus-android/releases/latest/download/strom-plus.apk">Android (APK)</a></p>
 <div class="card">
 <h2>Getting started</h2>
 <ol>
   <li>Open the app and pick your price area (DK1 west of the Great Belt, DK2 east). Prices work straight away.</li>
   <li>To see your own use, go to <a href="https://eloverblik.dk">eloverblik.dk</a>, choose <b>Privat</b> and sign in with MitID.</li>
-  <li>Choose <b>Datadeling</b> in the menu, tap <b>Opret token</b>, give it any name (e.g. Strøm+) and copy it. It is valid for a year.</li>
-  <li>Paste it into Strøm+ under <b>Settings</b> and pick your meter.</li>
+  <li>Open the menu (☰) and choose <b>API-adgang</b> (API access). Tap <b>Opret token</b> (Create token), name it Strøm+, tick the box and confirm. It is valid for a year.</li>
+  <li>Tap <b>Kopier til udklipsholder</b> (Copy to clipboard) and come back to Strøm+. It finds the token and connects by itself. Then pick your meter.</li>
 </ol>
 <p>To just look around, choose <b>Explore with sample data</b> in Settings.</p>
 </div>

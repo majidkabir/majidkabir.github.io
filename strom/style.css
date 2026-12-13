@@ -12,3 +12,6 @@ nav { display: flex; gap: 16px; margin: 10px 0 0; font-size: 15px; }
 small { opacity: .7; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
 td, th { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid rgba(127,127,127,.25); }
+.get { display: flex; align-items: center; gap: 18px; margin: 14px 0 0; }
+.get img { display: block; }
+.apk { font-weight: 600; }
