@@ -1,0 +1,1 @@
+import{T as e,_ as t,g as n,pt as r,st as i}from"./random.js";function a(t,a,o=1/0){return t===`ducks`&&o<e.below?{...i.ducks,w:e.w}:t===`bin`&&a.night>1?n:t===`undrawn`&&a.place>=r.fromPlace?{...i.undrawn,w:r.w}:i[t]}function o(e,r,i){let o=a(e,r,i);return o===n?{...o,hi:t.high}:o}export{o as n,a as t};

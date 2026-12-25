@@ -1,1 +1,1 @@
-var e;{let t=e||={};t.Heavy=`HEAVY`,t.Medium=`MEDIUM`,t.Light=`LIGHT`}var t;{let e=t||={};e.Success=`SUCCESS`,e.Warning=`WARNING`,e.Error=`ERROR`}export{t as n,e as t};
+var e;{let t=e||={};t.Documents=`DOCUMENTS`,t.Data=`DATA`,t.Library=`LIBRARY`,t.Cache=`CACHE`,t.External=`EXTERNAL`,t.ExternalStorage=`EXTERNAL_STORAGE`,t.ExternalCache=`EXTERNAL_CACHE`,t.LibraryNoCloud=`LIBRARY_NO_CLOUD`,t.Temporary=`TEMPORARY`}var t;{let e=t||={};e.UTF8=`utf8`,e.ASCII=`ascii`,e.UTF16=`utf16`}export{t as n,e as t};
