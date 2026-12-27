@@ -103,6 +103,10 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [by:jogger] Met somebody out running, {n} m too far. / Only one of them meant to be there.
 [by:jogger] Somebody said good morning. / It was a bit early for that.
 [by:jogger] Came into contact with exercise. / It was over quickly.
+[by:sprinkler] Slipped where the lawn was being watered. / The lawn is plastic.
+[by:sprinkler] Last seen {n} m from home, freshly watered. / Has not grown.
+[by:cat] Fell over a cat, {n} m from home. / The cat slept through it.
+[by:cat] Last seen beside a cat. / The cat says they have never met.
 [word] Walked into a word, {n} m from here. / It was spelt right, too.
 [pic:bed] Has a perfectly good bed at home. / This one is Preben's.
 [pic:bed] Last seen in a hammock. / There was already somebody in it.
@@ -199,6 +203,8 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [=duckling] the ducks have questions.
 [=ear] say sorry. In its other ear.
 [=by:jogger] walk. Don't run.
+[=by:sprinkler] wait until the water stops.
+[=by:cat] don't feed the cat.
 [=word] read it aloud.
 [=pic:hats] one hat is enough.
 [=pic:lids] don't clap. It only gets worse.
@@ -389,6 +395,10 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [by:jogger] Mødte en motionist {n} m herfra. / Kun den ene var der frivilligt.
 [by:jogger] Nogen sagde godmorgen. / Det var der ikke stemning for.
 [by:jogger] Har været i kontakt med motion. / Det gik hurtigt over.
+[by:sprinkler] Gled, hvor græsset blev vandet. / Græsset er af plastik.
+[by:sprinkler] Sidst set {n} m hjemmefra, nyvandet. / Er ikke vokset.
+[by:cat] Faldt over en kat {n} m hjemmefra. / Katten sov videre.
+[by:cat] Sidst set ved siden af en kat. / Katten siger, at de aldrig har mødt hinanden.
 [word] Gik ind i et ord {n} m herfra. / Det var endda stavet rigtigt.
 [pic:bed] Har en udmærket seng derhjemme. / Det her er Prebens.
 [pic:bed] Set i en hængekøje. / Der lå en i forvejen.
@@ -487,6 +497,8 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [=duckling] ænderne har et par spørgsmål.
 [=ear] sig undskyld. I det andet øre.
 [=by:jogger] gå. Bare gå.
+[=by:sprinkler] vent, til vandet stopper.
+[=by:cat] giv ikke katten mad.
 [=word] læs det højt.
 [=pic:hats] én hat er nok.
 [=pic:lids] lad være med at klappe.
@@ -676,6 +688,10 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [by:jogger] یکی بهش گفت صبح بخیر. / بهش برخورد.
 [by:jogger] خورد به یکی که داشت می‌دوید. / منتظرن افسر بیاد کروکی بکشه.
 [by:jogger] {n} متر اون‌ورتر، وسط ورزش مردم. / خودش قصد ورزش نداشت.
+[by:sprinkler] جلوی آب‌پاش لیز خورد. / چمنش مصنوعی بود.
+[by:sprinkler] {n} متر اون‌ورتر آبش دادن. / قد نکشید.
+[by:cat] {n} متر اون‌ورتر پاش گیر کرد به یه گربه. / گربه بیدار نشد.
+[by:cat] آخرین بار کنار یه گربه دیدنش. / گربه می‌گه نمی‌شناسدش.
 [word] رفت تو یه کلمه. / غلط املایی هم نداشت.
 [pic:bed] تو خونه تخت داره. تخت خوبیه. / این یکی صاحب داره. هوشنگ‌خان.
 [pic:bed] آخرین بار تو ننو دیده شده. / ننو یه‌نفره بود.
@@ -772,6 +788,8 @@ import{n as e}from"./random.js";import{r as t}from"./strings.js";import{C as n,D
 [=duckling] اردک‌ها یه عرضی دارن.
 [=ear] تو گوشش داد نزنین.
 [=by:jogger] ندوین. آروم بیارینش.
+[=by:sprinkler] صبر کنین آب‌پاش وایسه.
+[=by:cat] به گربه‌هه غذا ندین.
 [=word] بلند بخونینش.
 [=pic:hats] یه کلاه براش بسه.
 [=pic:lids] براش دست نزنین.
