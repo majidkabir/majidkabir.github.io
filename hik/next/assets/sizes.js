@@ -1,1 +1,0 @@
-import{c as e,et as t,l as n,ot as r,v as i}from"./tonight.js";function a(n,a,o=1/0){return n===`ducks`&&o<i.below?{...t.ducks,w:i.w}:n===`bin`&&a.night>1?e:n===`undrawn`&&a.place>=r.fromPlace?{...t.undrawn,w:r.w}:t[n]}function o(t,r,i){let o=a(t,r,i);return o===e?{...o,hi:n.high}:o}export{o as n,a as t};
