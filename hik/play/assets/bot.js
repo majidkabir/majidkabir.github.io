@@ -1,1 +1,1 @@
-export{N as PERFECT,P as createBot}from"./camera.js";
+export{R as PERFECT,z as createBot}from"./camera.js";
